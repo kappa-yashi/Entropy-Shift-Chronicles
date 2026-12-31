@@ -24,6 +24,7 @@
 14. [Χειρισμός](#14-χειρισμός)
 15. [Εγκατάσταση και αποθήκευση](#15-εγκατάσταση-και-αποθήκευση)
 16. [Όλα τα levels](#16-όλα-τα-levels)
+17. [Skins](#17-skins)
 
 ## 1. Το παιχνίδι σε ένα λεπτό
 
@@ -32,6 +33,8 @@
 - Κάθε level έχει έναν **στόχο** και έναν αριθμό **κινήσεων**. Φτάσε τον στόχο πριν τελειώσουν οι κινήσεις.
 - Οι σειρές σου γεμίζουν έναν μετρητή. Όταν γεμίσει, τραβάς μια **κάρτα**. Οι πράσινες βοηθούν. Οι κόκκινες είναι κατάρες.
 - Δεν υπάρχει χρόνος. Σκέψου όσο θέλεις. Η μόνη εξαίρεση είναι [το Reckoning](#10-the-reckoning-η-ώρα-της-κρίσης).
+
+Η πρώτη οθόνη ρωτάει ποιο [skin](#17-skins) θέλεις. Οι εικόνες του οδηγού δείχνουν το *Runes*. Οι κανόνες είναι ίδιοι σε όλα.
 
 ## 2. Η οθόνη
 
@@ -210,9 +213,9 @@
 
 ## 9. The Maelstrom: η δίνη
 
-<img src="images/maelstrom-live.webp" alt="Η δίνη ανοίγει, ταΐζεται και κλείνει">
+<img src="images/maelstrom-open.webp" alt="Η δίνη άνοιξε πίσω από το ταμπλό">
 
-Από το **level 4** ανοίγει μια χρυσή δίνη, μία φορά σε κάθε level.
+Από το **level 4** ανοίγει μια δίνη, μία φορά σε κάθε level.
 
 1. **Σε προειδοποιεί.** «Something stirs under the stones.» Μετά την επόμενη κίνησή σου ανοίγει.
 2. **Ρουφάει τα πάντα.** Όσο είναι ανοιχτή δεν παίρνεις **κανέναν πόντο**: τους βλέπεις να τραβιούνται στο κέντρο της.
@@ -357,3 +360,42 @@
 | 28 | 25 | 6.100 | 5.300 | 5.800 |
 | 29 | 25 | 6.300 | 5.500 | 6.000 |
 | 30 | 25 | 6.400 | 5.600 | 6.200 |
+
+## 17. Skins
+
+<img src="images/skins.webp" alt="Η πρώτη οθόνη: δύο πύλες, Runes και Abyss">
+
+Ένα skin αλλάζει την εμφάνιση του παιχνιδιού και τα ονόματα των καρτών. **Δεν αλλάζει ποτέ τους κανόνες, τους πόντους ή τα levels.**
+
+- Η πρώτη οθόνη δείχνει κάθε skin σαν μια πύλη. Κάνε κλικ σε μία, ή διάλεξε με τα βελάκια και Enter. Το παιχνίδι θυμάται την τελευταία.
+- Το *Skins* στο κεντρικό μενού σε γυρίζει εκεί. Ένα level που έχεις ξεκινήσει σε περιμένει όπως το άφησες.
+
+**Runes:** μεταλλικοί ρούνοι σε μαύρη πέτρα. **Abyss:** τα λείψανα μιας βυθισμένης λατρείας σε βρεγμένη πέτρα, με άλλο μέρος του βυθού πίσω από κάθε level.
+
+<img src="images/abyss-board.webp" alt="Ένα level στο Abyss">
+
+Τα χρώματα μένουν ίδια, για να βρίσκεις αμέσως τον δρόμο σου:
+
+| Runes | Abyss | |
+|---|---|---|
+| <img src="images/tile-fire.webp" alt="Fire" width="64"> | <img src="images/abyss-tile-fire.webp" alt="Fire, Abyss" width="64"> | Fire |
+| <img src="images/tile-ether.webp" alt="Ether" width="64"> | <img src="images/abyss-tile-ether.webp" alt="Ether, Abyss" width="64"> | Ether |
+| <img src="images/tile-earth.webp" alt="Earth" width="64"> | <img src="images/abyss-tile-earth.webp" alt="Earth, Abyss" width="64"> | Earth |
+| <img src="images/tile-sun.webp" alt="Solar Disc" width="64"> | <img src="images/abyss-tile-sun.webp" alt="Solar Disc, Abyss" width="64"> | Solar Disc |
+| <img src="images/tile-eye.webp" alt="All-Seeing Eye" width="64"> | <img src="images/abyss-tile-eye.webp" alt="All-Seeing Eye, Abyss" width="64"> | All-Seeing Eye |
+| <img src="images/tile-water.webp" alt="Water" width="64"> | <img src="images/abyss-tile-water.webp" alt="Water, Abyss" width="64"> | Water |
+
+Οι κάρτες κάνουν τα ίδια με άλλα ονόματα:
+
+| Runes | Abyss | |
+|---|---|---|
+| Paladin's Maul | Drowned Anchor | <img src="images/abyss-card-anchor.webp" alt="Drowned Anchor" width="200"> |
+| Arcane Nova | Forbidden Verse | <img src="images/abyss-card-verse.webp" alt="Forbidden Verse" width="200"> |
+| Chronos Hourglass | Stopped Watch | <img src="images/abyss-card-watch.webp" alt="Stopped Watch" width="200"> |
+| Cursed Rubble | Coral Curse | <img src="images/abyss-card-coral.webp" alt="Coral Curse" width="200"> |
+| Chaos Vortex | Wrong Angles | <img src="images/abyss-card-angles.webp" alt="Wrong Angles" width="200"> |
+| Ethereal Shackles | The Embrace | <img src="images/abyss-card-embrace.webp" alt="The Embrace" width="200"> |
+
+<img src="images/abyss-maelstrom.webp" alt="Το Maelstrom στο Abyss">
+
+*Το Maelstrom στο Abyss.*
