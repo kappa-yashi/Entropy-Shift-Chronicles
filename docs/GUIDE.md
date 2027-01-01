@@ -22,6 +22,7 @@
 14. [Controls](#14-controls)
 15. [Install and saved game](#15-install-and-saved-game)
 16. [All levels](#16-all-levels)
+17. [Skins](#17-skins)
 
 ## 1. The game in one minute
 
@@ -30,6 +31,8 @@ Swap two neighbouring tiles so that three or more of a kind line up. They break,
 - Every level has a **target** and a number of **moves**. Reach the target before the moves run out.
 - Your rows fill a meter. When it is full you draw a **card**. Green cards help you. Red cards are curses.
 - There is no clock. Think as long as you like. The one exception is [the Reckoning](#10-the-reckoning).
+
+The first screen asks which [skin](#17-skins) you want. The pictures in this guide show *Runes*; the rules are the same in all of them.
 
 ## 2. The screen
 
@@ -208,9 +211,9 @@ On **Normal and Hard** a curse that strikes by itself also **takes moves**: 1 on
 
 ## 9. The Maelstrom
 
-<img src="images/maelstrom-live.webp" alt="The Maelstrom opens, is fed and closes">
+<img src="images/maelstrom-open.webp" alt="The Maelstrom has opened behind the board">
 
-From **level 4** a golden whirl opens once in each level.
+From **level 4** a whirl opens once in each level.
 
 1. **It warns you.** "Something stirs under the stones." After your next move it opens.
 2. **It swallows everything.** While it is open you win **no points**: you see them dragged into its middle.
@@ -355,3 +358,42 @@ The game saves after every move and works without internet. Your saved game is h
 | 28 | 25 | 6,100 | 5,300 | 5,800 |
 | 29 | 25 | 6,300 | 5,500 | 6,000 |
 | 30 | 25 | 6,400 | 5,600 | 6,200 |
+
+## 17. Skins
+
+<img src="images/skins.webp" alt="The first screen: two gates, Runes and Abyss">
+
+A skin changes how the game looks and what the cards are called. **It never changes the rules, the points or the levels.**
+
+- The first screen shows every skin as a gate. Click one, or use the arrows and Enter. The game remembers the last one.
+- *Skins* in the main menu brings you back there. A level you have started waits for you as you left it.
+
+**Runes:** metal runes on black stone. **Abyss:** the relics of a drowned cult, on wet stone, with another place in the deep behind each level.
+
+<img src="images/abyss-board.webp" alt="A level in Abyss">
+
+The colours stay the same, so that you can find your way at once:
+
+| Runes | Abyss | |
+|---|---|---|
+| <img src="images/tile-fire.webp" alt="Fire" width="64"> | <img src="images/abyss-tile-fire.webp" alt="Fire, Abyss" width="64"> | Fire |
+| <img src="images/tile-ether.webp" alt="Ether" width="64"> | <img src="images/abyss-tile-ether.webp" alt="Ether, Abyss" width="64"> | Ether |
+| <img src="images/tile-earth.webp" alt="Earth" width="64"> | <img src="images/abyss-tile-earth.webp" alt="Earth, Abyss" width="64"> | Earth |
+| <img src="images/tile-sun.webp" alt="Solar Disc" width="64"> | <img src="images/abyss-tile-sun.webp" alt="Solar Disc, Abyss" width="64"> | Solar Disc |
+| <img src="images/tile-eye.webp" alt="All-Seeing Eye" width="64"> | <img src="images/abyss-tile-eye.webp" alt="All-Seeing Eye, Abyss" width="64"> | All-Seeing Eye |
+| <img src="images/tile-water.webp" alt="Water" width="64"> | <img src="images/abyss-tile-water.webp" alt="Water, Abyss" width="64"> | Water |
+
+The cards do the same under other names:
+
+| Runes | Abyss | |
+|---|---|---|
+| Paladin's Maul | Drowned Anchor | <img src="images/abyss-card-anchor.webp" alt="Drowned Anchor" width="200"> |
+| Arcane Nova | Forbidden Verse | <img src="images/abyss-card-verse.webp" alt="Forbidden Verse" width="200"> |
+| Chronos Hourglass | Stopped Watch | <img src="images/abyss-card-watch.webp" alt="Stopped Watch" width="200"> |
+| Cursed Rubble | Coral Curse | <img src="images/abyss-card-coral.webp" alt="Coral Curse" width="200"> |
+| Chaos Vortex | Wrong Angles | <img src="images/abyss-card-angles.webp" alt="Wrong Angles" width="200"> |
+| Ethereal Shackles | The Embrace | <img src="images/abyss-card-embrace.webp" alt="The Embrace" width="200"> |
+
+<img src="images/abyss-maelstrom.webp" alt="The Maelstrom in Abyss">
+
+*The Maelstrom in Abyss.*

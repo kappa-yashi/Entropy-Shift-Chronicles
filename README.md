@@ -1,8 +1,8 @@
 # Entropy Shift Chronicles
 
-![Main menu](docs/images/menu.webp)
+![Two skins: Runes and Abyss](docs/images/skins.webp)
 
-A match-3 strategy game with cards, by [kappa.yashi](https://www.kappayashi.page/). Line up metal runes on a board of black stone, play green cards, and burn or release red curses before they strike. Feed the Maelstrom, answer the Reckoning.
+A match-3 strategy game with cards, by [kappa.yashi](https://www.kappayashi.page/). Line up metal runes on black stone, or the relics of a drowned cult, play green cards, and burn or release red curses before they strike. Feed the Maelstrom, answer the Reckoning.
 
 Free of charge. No ads, no accounts, no internet needed.
 
@@ -27,6 +27,7 @@ The programs are not signed yet, so Windows and macOS will ask before the first 
 
 - 10 levels on Easy, Normal and Hard, then endless ones
 - 3 green cards, 3 curses, 2 events
+- 2 skins, chosen on the first screen: Runes and Abyss
 - You always see what strikes next, and where
 
 ## Something is wrong?
