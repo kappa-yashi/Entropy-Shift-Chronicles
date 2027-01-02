@@ -361,39 +361,58 @@ The game saves after every move and works without internet. Your saved game is h
 
 ## 17. Skins
 
-<img src="images/skins.webp" alt="The first screen: two gates, Runes and Abyss">
+<img src="images/skins.webp" alt="The first screen: three gates, Runes, Abyss and Armada">
 
-A skin changes how the game looks and what the cards are called. **It never changes the rules, the points or the levels.**
+A skin changes how the game looks and what the cards are called. It also brings its own lettering and its own music. **It never changes the rules, the points or the levels.**
 
 - The first screen shows every skin as a gate. Click one, or use the arrows and Enter. The game remembers the last one.
 - *Skins* in the main menu brings you back there. A level you have started waits for you as you left it.
 
-**Runes:** metal runes on black stone. **Abyss:** the relics of a drowned cult, on wet stone, with another place in the deep behind each level.
+**Runes:** metal runes on black stone. **Abyss:** the relics of a drowned cult, on wet stone, with another place in the deep behind each level. **Armada:** a fleet of ships in open space, with ten skies.
 
 <img src="images/abyss-board.webp" alt="A level in Abyss">
 
 The colours stay the same, so that you can find your way at once:
 
-| Runes | Abyss | |
-|---|---|---|
-| <img src="images/tile-fire.webp" alt="Fire" width="64"> | <img src="images/abyss-tile-fire.webp" alt="Fire, Abyss" width="64"> | Fire |
-| <img src="images/tile-ether.webp" alt="Ether" width="64"> | <img src="images/abyss-tile-ether.webp" alt="Ether, Abyss" width="64"> | Ether |
-| <img src="images/tile-earth.webp" alt="Earth" width="64"> | <img src="images/abyss-tile-earth.webp" alt="Earth, Abyss" width="64"> | Earth |
-| <img src="images/tile-sun.webp" alt="Solar Disc" width="64"> | <img src="images/abyss-tile-sun.webp" alt="Solar Disc, Abyss" width="64"> | Solar Disc |
-| <img src="images/tile-eye.webp" alt="All-Seeing Eye" width="64"> | <img src="images/abyss-tile-eye.webp" alt="All-Seeing Eye, Abyss" width="64"> | All-Seeing Eye |
-| <img src="images/tile-water.webp" alt="Water" width="64"> | <img src="images/abyss-tile-water.webp" alt="Water, Abyss" width="64"> | Water |
+| Runes | Abyss | Armada | |
+|---|---|---|---|
+| <img src="images/tile-fire.webp" alt="Fire" width="64"> | <img src="images/abyss-tile-fire.webp" alt="Fire, Abyss" width="64"> | <img src="images/armada-tile-fire.webp" alt="Fire, Armada" width="64"> | Fire |
+| <img src="images/tile-ether.webp" alt="Ether" width="64"> | <img src="images/abyss-tile-ether.webp" alt="Ether, Abyss" width="64"> | <img src="images/armada-tile-ether.webp" alt="Ether, Armada" width="64"> | Ether |
+| <img src="images/tile-earth.webp" alt="Earth" width="64"> | <img src="images/abyss-tile-earth.webp" alt="Earth, Abyss" width="64"> | <img src="images/armada-tile-earth.webp" alt="Earth, Armada" width="64"> | Earth |
+| <img src="images/tile-sun.webp" alt="Solar Disc" width="64"> | <img src="images/abyss-tile-sun.webp" alt="Solar Disc, Abyss" width="64"> | <img src="images/armada-tile-sun.webp" alt="Solar Disc, Armada" width="64"> | Solar Disc |
+| <img src="images/tile-eye.webp" alt="All-Seeing Eye" width="64"> | <img src="images/abyss-tile-eye.webp" alt="All-Seeing Eye, Abyss" width="64"> | <img src="images/armada-tile-eye.webp" alt="All-Seeing Eye, Armada" width="64"> | All-Seeing Eye |
+| <img src="images/tile-water.webp" alt="Water" width="64"> | <img src="images/abyss-tile-water.webp" alt="Water, Abyss" width="64"> | <img src="images/armada-tile-water.webp" alt="Water, Armada" width="64"> | Water |
 
 The cards do the same under other names:
 
-| Runes | Abyss | |
+| Runes | Abyss | Armada |
 |---|---|---|
-| Paladin's Maul | Drowned Anchor | <img src="images/abyss-card-anchor.webp" alt="Drowned Anchor" width="200"> |
-| Arcane Nova | Forbidden Verse | <img src="images/abyss-card-verse.webp" alt="Forbidden Verse" width="200"> |
-| Chronos Hourglass | Stopped Watch | <img src="images/abyss-card-watch.webp" alt="Stopped Watch" width="200"> |
-| Cursed Rubble | Coral Curse | <img src="images/abyss-card-coral.webp" alt="Coral Curse" width="200"> |
-| Chaos Vortex | Wrong Angles | <img src="images/abyss-card-angles.webp" alt="Wrong Angles" width="200"> |
-| Ethereal Shackles | The Embrace | <img src="images/abyss-card-embrace.webp" alt="The Embrace" width="200"> |
+| Paladin's Maul | Drowned Anchor<br><img src="images/abyss-card-anchor.webp" alt="Drowned Anchor" width="200"> | Siege Ram<br><img src="images/armada-card-ram.webp" alt="Siege Ram" width="200"> |
+| Arcane Nova | Forbidden Verse<br><img src="images/abyss-card-verse.webp" alt="Forbidden Verse" width="200"> | Nova Charge<br><img src="images/armada-card-nova.webp" alt="Nova Charge" width="200"> |
+| Chronos Hourglass | Stopped Watch<br><img src="images/abyss-card-watch.webp" alt="Stopped Watch" width="200"> | Stasis Pod<br><img src="images/armada-card-pod.webp" alt="Stasis Pod" width="200"> |
+| Cursed Rubble | Coral Curse<br><img src="images/abyss-card-coral.webp" alt="Coral Curse" width="200"> | Dead Hull<br><img src="images/armada-card-hull.webp" alt="Dead Hull" width="200"> |
+| Chaos Vortex | Wrong Angles<br><img src="images/abyss-card-angles.webp" alt="Wrong Angles" width="200"> | Gravity Fault<br><img src="images/armada-card-fault.webp" alt="Gravity Fault" width="200"> |
+| Ethereal Shackles | The Embrace<br><img src="images/abyss-card-embrace.webp" alt="The Embrace" width="200"> | Tractor Lock<br><img src="images/armada-card-lock.webp" alt="Tractor Lock" width="200"> |
 
 <img src="images/abyss-maelstrom.webp" alt="The Maelstrom in Abyss">
 
 *The Maelstrom in Abyss.*
+
+### Armada: what looks different
+
+<img src="images/armada-field.webp" alt="A level in Armada with wrecks and force fields">
+
+| | | In the rest of the guide |
+|---|---|---|
+| <img src="images/armada-tile-wreck.webp" alt="Wreck" width="64"> | **Wreck.** A ship that is hit stays where it is, as its own wreck. | Stone |
+| <img src="images/armada-tile-field.webp" alt="Force field" width="64"> | **Force field.** It holds the ship: it cannot be swapped, but it still matches. | Chain |
+
+Cards that help you are cyan instead of green. Before a curse strikes, the marked ships flicker into what they will become.
+
+<img src="images/armada-maelstrom.webp" alt="The Maelstrom in Armada">
+
+*The Maelstrom in Armada is a black hole.*
+
+<img src="images/armada-reckoning.webp" alt="The Reckoning in Armada">
+
+*The Reckoning in Armada.*
